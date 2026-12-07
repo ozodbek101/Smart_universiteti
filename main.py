@@ -304,7 +304,14 @@ def menyu():
 
 
 if __name__ == "__main__":
-    try:
-        menyu()
-    except (KeyboardInterrupt, EOFError):
-        print(C.B + "\n  Xayr! 🎓\n" + C.END)
+    import sys
+    if "--menu" in sys.argv:
+        # Terminal menyusi: python3 main.py --menu
+        try:
+            menyu()
+        except (KeyboardInterrupt, EOFError):
+            print(C.B + "\n  Xayr! 🎓\n" + C.END)
+    else:
+        # Standart: veb-sayt brauzerda ochiladi
+        import web_server
+        web_server.run()

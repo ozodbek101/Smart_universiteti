@@ -1,0 +1,46 @@
+test_eski_interfeys_ozgarmagan (tests.test_smart.AdapterTest) ... ok
+test_nol_summa (tests.test_smart.AdapterTest) ... ok
+test_summa_xml_orqali_yetkaziladi (tests.test_smart.AdapterTest) ... ok
+test_bitta_xizmat (tests.test_smart.DecoratorTest) ... ok
+test_standart_faqat_summa (tests.test_smart.DecoratorTest) ... ok
+test_tartib_muhim_emas_summa_uchun (tests.test_smart.DecoratorTest) ... ok
+test_tavsif_zanjiri (tests.test_smart.DecoratorTest) ... ok
+test_xizmatlar_zanjiri (tests.test_smart.DecoratorTest) ... ok
+test_har_bir_tur_togri_sinf (tests.test_smart.FactoryTest) ... ok
+test_har_safar_yangi_obyekt (tests.test_smart.FactoryTest) ... ok
+test_kalitlar_6_ta (tests.test_smart.FactoryTest) ... ok
+test_noma_lum_tur_xato_beradi (tests.test_smart.FactoryTest) ... ok
+test_tavsif_formati (tests.test_smart.FactoryTest) ... ok
+test_jami_kredit (tests.test_smart.IntegratsiyaTest) ... ok
+test_to_liq_hisob (tests.test_smart.IntegratsiyaTest) ... ok
+test_abstract_yangila_majburiy (tests.test_smart.ObserverTest) ... ok
+test_boshlangich_holat (tests.test_smart.ObserverTest) ... ok
+test_obunachi_yoq_bolsa_xato_yoq (tests.test_smart.ObserverTest) ... ok
+test_obunachilar_xabar_oladi (tests.test_smart.ObserverTest) ... ok
+test_bir_xil_obyekt_qaytadi (tests.test_smart.SingletonTest) ... ok
+test_holat_nusxalar_orasida_saqlanadi (tests.test_smart.SingletonTest) ... ok
+test_tozalash (tests.test_smart.SingletonTest) ... ok
+test_alochi_yarim (tests.test_smart.StrategyTest) ... ok
+test_foiz_100_nolga_teng (tests.test_smart.StrategyTest) ... ok
+test_foiz_nol (tests.test_smart.StrategyTest) ... ok
+test_foizli_15_foiz (tests.test_smart.StrategyTest) ... ok
+test_imtiyozsiz_ozgarmaydi (tests.test_smart.StrategyTest) ... ok
+test_nol_summa (tests.test_smart.StrategyTest) ... ok
+test_baholar_ortacha (tests.test_smart.TerminalMenyuTest) ... ok
+test_bosh_ro_yxat_xabari (tests.test_smart.TerminalMenyuTest) ... ok
+test_chiqish_0_bilan (tests.test_smart.TerminalMenyuTest) ... ok
+test_fan_qoshish_oqimi (tests.test_smart.TerminalMenyuTest) ... ok
+test_hisob_va_imtiyoz (tests.test_smart.TerminalMenyuTest) ... ok
+test_noto_gri_tanlov_xabari (tests.test_smart.TerminalMenyuTest) ... ok
+test_asosiy_elementlar_bor (tests.test_smart.VebSahifaTest) ... ok
+test_html_teglar_muvozanatda (tests.test_smart.VebSahifaTest) ... ok
+test_imtiyoz_qiymatlari (tests.test_smart.VebSahifaTest) ... ok
+test_js_narxlari_python_bilan_mos (tests.test_smart.VebSahifaTest) ... ok
+test_qoshimcha_xizmat_narxlari (tests.test_smart.VebSahifaTest) ... ok
+test_tolov_usullari (tests.test_smart.VebSahifaTest) ... ok
+test_server_sahifani_qaytaradi (tests.test_smart.WebServerTest) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.615s
+
+OK
